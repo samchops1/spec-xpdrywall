@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="sheetTitle sheetDesc">
+  <title id="sheetTitle">Standing drywall sheet with a factory blue edge, score line, T-square, and taping knife</title>
+  <desc id="sheetDesc">Illustration only. Not a job photo.</desc>
+  <rect width="640" height="480" fill="#2a2f36"/>
+  <rect x="28" y="28" width="584" height="424" fill="#1b1e22"/>
+  <!-- standing sheet -->
+  <g transform="translate(78 46)">
+    <rect x="10" y="14" width="248" height="372" fill="#16181b" opacity="0.45"/>
+    <rect x="0" y="0" width="248" height="372" fill="#f4efe3" stroke="#d2c8b4" stroke-width="2"/>
+    <rect x="0" y="0" width="22" height="372" fill="#1e4d8c"/>
+    <!-- layout marks -->
+    <g stroke="#1e4d8c" stroke-width="1" opacity="0.28" stroke-dasharray="3 7">
+      <line x1="70" y1="12" x2="70" y2="360"/>
+      <line x1="124" y1="12" x2="124" y2="360"/>
+      <line x1="178" y1="12" x2="178" y2="360"/>
+    </g>
+    <!-- score -->
+    <line x1="36" y1="186" x2="236" y2="186" stroke="#c4532a" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="40" y="176" fill="#c4532a" font-family="Arial Narrow, sans-serif" font-size="18" letter-spacing="3">SCORE</text>
+    <text x="36" y="348" fill="#15376a" font-family="Arial Narrow, sans-serif" font-size="20" letter-spacing="2.5">XP DRYWALL</text>
+  </g>
+  <!-- T-square -->
+  <g transform="translate(360 58)">
+    <rect x="0" y="0" width="196" height="22" fill="#8a8578"/>
+    <rect x="86" y="18" width="16" height="280" fill="#c9c0ae"/>
+    <rect x="90" y="18" width="8" height="280" fill="#e7decc"/>
+  </g>
+  <!-- taping knife + mud -->
+  <g transform="translate(390 330)">
+    <ellipse cx="78" cy="54" rx="86" ry="28" fill="#3a3530"/>
+    <ellipse cx="78" cy="50" rx="74" ry="20" fill="#cfc6b2"/>
+    <ellipse cx="78" cy="46" rx="58" ry="12" fill="#e7decc"/>
+    <rect x="8" y="8" width="118" height="10" rx="1" fill="#c5cdd4"/>
+    <rect x="118" y="6" width="54" height="14" fill="#c4532a"/>
+  </g>
+</svg>
